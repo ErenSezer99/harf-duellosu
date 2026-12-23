@@ -1,0 +1,10 @@
+{
+  "name": "harf-duellosu",
+  "version": "1.0.0",
+  "description": "Web tabanlı çok oyunculu ve aynı cihazda oynanabilen klasik Adam Asmaca düellosu",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  }
+}

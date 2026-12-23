@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: harf-duellosu
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
